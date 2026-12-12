@@ -1,40 +1,80 @@
 # TasteMatch Privacy Policy
 
-Last updated: 20 November 2026
+**Last updated: 12 December 2026**
 
-TasteMatch is a student-developed restaurant discovery application. This policy explains how information is handled when you use the app.
+TasteMatch is a student-developed restaurant discovery application. This policy explains what information TasteMatch processes, how it is used, which third-party services are involved, and how users can exercise their privacy rights.
 
-## Information the app uses
+## 1. Information TasteMatch processes
 
-TasteMatch may process the following information:
-- Account details provided during registration, such as name, email address and phone number.
-- Restaurant search preferences, including location, cuisine, budget, dietary requirements and maximum distance.
-- Messages and questions submitted to the TasteMatch AI chatbot.
-- Restaurants that users choose to save.
+When using TasteMatch, the following information may be processed:
 
-## How information is used
+- **Account information:** name, email address and phone number provided during registration.
+- **Verification information:** email address and temporary verification codes used for sign-in.
+- **Restaurant search preferences:** location entered by the user, cuisine, budget, dietary requirements, maximum distance and natural-language search requests.
+- **AI chatbot information:** messages submitted to the chatbot and the responses generated.
+- **Chatbot reports:** when a user reports an AI response, the account email address, reported response, reason for the report and report date are recorded.
+- **Saved restaurants:** saved restaurant selections are currently maintained in the app session and are not stored in the account database.
 
-This information is used to provide account access, restaurant search results, saved restaurant features and chatbot assistance.
+TasteMatch uses the location information entered by users and does not require precise GPS location for restaurant searches.
 
-## AI chatbot and third-party services
+## 2. How information is used
 
-When a user sends a message to the TasteMatch chatbot, the message is sent to the TasteMatch backend API. The backend forwards the message to the Groq API, which provides the language model service used to generate the response.
+Information is processed to:
+
+- Register accounts and provide secure email-code login.
+- Find restaurants according to user preferences.
+- Display restaurant details and saved restaurants.
+- Provide AI chatbot assistance.
+- Monitor daily chatbot usage limits.
+- Review reports about AI-generated responses.
+- Display restaurant prices in supported currencies.
+
+## 3. Third-party services
+
+TasteMatch uses the following services to provide its features:
+
+**Render:** Hosts the TasteMatch backend API and processes application requests and account information.
+
+**Brevo:** Sends email verification codes to users during login.
+
+**Groq:** Provides the language-model service used by the AI chatbot. Chatbot messages are transmitted through the TasteMatch backend to generate responses.
+
+**ExchangeRate-API:** Provides exchange-rate information through `open.er-api.com` so restaurant prices can be displayed in supported currencies.
+
+These providers process information as necessary to provide their respective services and are subject to their own privacy practices.
 
 Users should not submit passwords, payment details or other highly sensitive personal information to the chatbot.
 
-## Data sharing
+## 4. Data retention and deletion
 
-Information is shared with third-party service providers only as needed to operate the app's features. In particular, chatbot messages are sent to Groq for AI response generation.
+Account information is retained while the account remains active.
 
-## Data security
+Users can permanently delete their TasteMatch account through the **Delete Account** option on the app's home screen. The app asks for confirmation before deletion.
 
-TasteMatch uses a backend API to handle app requests. Users should keep their login details private and use the app responsibly. No online service can guarantee absolute security.
+After confirmation, the deletion process removes the account record, revokes active login sessions, and deletes associated chatbot usage records and chatbot reports held by TasteMatch.
 
-## Children's privacy
+Saved restaurant selections are maintained in the app session rather than the account database. Deleting an account also clears the saved list from the current app session.
+
+Information already processed by third-party providers is subject to those providers' applicable data-handling and retention practices.
+
+## 5. Data security
+
+TasteMatch communicates with its hosted backend over HTTPS. Account access is protected using email verification codes and authenticated sessions.
+
+Reasonable measures are taken to protect application information. However, no online service can guarantee absolute security.
+
+## 6. Children's privacy
 
 TasteMatch is intended for a general audience and is not specifically designed for children.
 
-## Changes and contact
+## 7. User privacy rights and contact
 
-This policy may be updated as the student project develops. For questions about this policy, contact the TasteMatch project developer through the project repository.
+Users may request information about their personal data or raise privacy concerns through the privacy contact provided below.
 
+For privacy-related questions, data requests or assistance with account deletion, contact:
+
+**Privacy contact:** kuchastephanie@gmail.com
+
+## 8. Changes to this policy
+
+This privacy policy may be updated when TasteMatch changes its features, services or data-handling practices. The latest version will be published in the public TasteMatch privacy-policy repository.
